@@ -906,7 +906,7 @@ st.markdown("""
    target="_blank" rel="noopener"
    style="
       position: fixed;
-      bottom: 15px;
+      top: 15px;
       left: 15px;
       z-index: 999999;
       display: block;
@@ -917,8 +917,9 @@ st.markdown("""
    ">
    <img src="https://alumni.saylaniit.com/assets/badge-featured.svg"
         alt="Live on Alumni Link Launchpad by Saylani IT"
-        width="190" />
+        width="150" />
 </a>
 """, unsafe_allow_html=True)
+
 
 
