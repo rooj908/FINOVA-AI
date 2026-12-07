@@ -1,0 +1,22 @@
+-- FRAUD AMOUNT BY TRANSACTION TYPE
+
+SELECT
+    type,
+
+    COUNT(*) AS fraud_transactions,
+
+    CAST(
+        SUM(amount) AS DECIMAL(19,2)
+    ) AS total_fraud_amount,
+
+    CAST(
+        AVG(amount) AS DECIMAL(19,2)
+    ) AS average_fraud_amount
+
+FROM raw.transactions
+
+WHERE isFraud = 1
+
+GROUP BY type
+
+ORDER BY total_fraud_amount DESC;
