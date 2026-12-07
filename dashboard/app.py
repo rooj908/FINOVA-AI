@@ -906,17 +906,18 @@ st.markdown("""
    target="_blank" rel="noopener"
    style="
       position: fixed;
-      bottom: 20px;
-      right: 20px;
+      bottom: 15px;
+      right: 15px;
       z-index: 999999;
       display: block;
       background: #ffffff;
-      padding: 5px;
+      padding: 3px;
       border-radius: 10px;
       box-shadow: 0 4px 18px rgba(0,0,0,0.35);
    ">
    <img src="https://alumni.saylaniit.com/assets/badge-featured.svg"
         alt="Live on Alumni Link Launchpad by Saylani IT"
-        width="260" />
+        width="190" />
 </a>
 """, unsafe_allow_html=True)
+
