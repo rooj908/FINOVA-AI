@@ -907,7 +907,7 @@ st.markdown("""
    style="
       position: fixed;
       bottom: 15px;
-      right: 15px;
+      left: 15px;
       z-index: 999999;
       display: block;
       background: #ffffff;
@@ -920,4 +920,5 @@ st.markdown("""
         width="190" />
 </a>
 """, unsafe_allow_html=True)
+
 
